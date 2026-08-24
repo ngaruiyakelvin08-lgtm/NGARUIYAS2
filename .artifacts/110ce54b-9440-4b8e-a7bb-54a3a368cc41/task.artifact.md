@@ -1,0 +1,2 @@
+- [x] Remove dummy shadowing functions in `ExploreScreen.kt`
+- [x] Verify build with `./gradlew :app:compileDebugKotlin`

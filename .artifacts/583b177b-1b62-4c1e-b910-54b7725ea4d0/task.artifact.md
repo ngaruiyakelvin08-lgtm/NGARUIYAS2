@@ -1,0 +1,11 @@
+- [x] Refactor `Routes.kt`
+    - [x] Remove redundant `companion object` and `val MyJourney: Any`
+- [x] Fix `HomeScreen.kt`
+    - [x] Replace problematic `FeatureCard` with `TrustCard`
+    - [x] Fix dashboard layout and navigation for "My Property Journey"
+- [x] Fix `MyJourneyScreen.kt`
+    - [x] Fix syntax error in `Text` modifier (`letterSpacing`)
+    - [x] Update icons to `AutoMirrored` versions
+    - [x] Clean up imports
+- [x] Verify build status
+- [x] Verify navigation flow

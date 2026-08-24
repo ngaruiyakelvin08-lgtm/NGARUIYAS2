@@ -1,0 +1,7 @@
+- [x] Connect RegisterScreen in AppNavHost.kt
+- [x] Implement Firestore persistence in RegisterScreen.kt
+- [x] Add navigation back to Login from RegisterScreen.kt
+- [x] Verify compilation and sync
+- [x] Refactor LoginScreen to use AuthRepository
+- [x] Add scroll support to LoginScreen layout
+- [x] Verify Login flow and clickability

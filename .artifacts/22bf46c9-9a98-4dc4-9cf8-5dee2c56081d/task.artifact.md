@@ -1,0 +1,3 @@
+- [x] Add `MyJourney` to `Routes.kt`
+- [x] Register `MyJourneyScreen` in `AppNavHost.kt`
+- [x] Verify build

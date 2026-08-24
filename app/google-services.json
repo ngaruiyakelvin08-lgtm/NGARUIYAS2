@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "819897468944",
+    "firebase_url": "https://ngaruiyas-486d8-default-rtdb.firebaseio.com",
+    "project_id": "ngaruiyas-486d8",
+    "storage_bucket": "ngaruiyas-486d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819897468944:android:c0647c488f7610617a2295",
+        "android_client_info": {
+          "package_name": "com.kelvin.ngaruiyas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6vvX90dX9cmABEqVgryNa54Y4QNtg3V8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
